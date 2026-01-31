@@ -1,158 +1,158 @@
-CREATE TABLE d_prices (
+CREATE TABLE raw_d_prices (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_prices PRIMARY KEY (code)
 );
 
-CREATE TABLE d_transformation (
+CREATE TABLE raw_d_transformation (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_transformation PRIMARY KEY (code)
 );
 
-CREATE TABLE d_maturity (
+CREATE TABLE raw_d_maturity (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_maturity PRIMARY KEY (code)
 );
 
-CREATE TABLE d_valuation (
+CREATE TABLE raw_d_valuation (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_valuation PRIMARY KEY (code)
 );
 
-CREATE TABLE d_expenditure (
+CREATE TABLE raw_d_expenditure (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_expenditure PRIMARY KEY (code)
 );
 
-CREATE TABLE d_sto (
+CREATE TABLE raw_d_sto (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_sto PRIMARY KEY (code)
 );
 
-CREATE TABLE d_conf_status (
+CREATE TABLE raw_d_conf_status (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_conf_status PRIMARY KEY (code)
 );
 
-CREATE TABLE d_obs_status_fr (
+CREATE TABLE raw_d_obs_status_fr (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_obs_status_fr PRIMARY KEY (code)
 );
 
-CREATE TABLE d_obs_status (
+CREATE TABLE raw_d_obs_status (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_obs_status PRIMARY KEY (code)
 );
 
-CREATE TABLE d_consolidation (
+CREATE TABLE raw_d_consolidation (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_consolidation PRIMARY KEY (code)
 );
 
-CREATE TABLE d_freq (
+CREATE TABLE raw_d_freq (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_freq PRIMARY KEY (code)
 );
 
-CREATE TABLE d_product (
+CREATE TABLE raw_d_product (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_product PRIMARY KEY (code)
 );
 
-CREATE TABLE d_ref_sector (
+CREATE TABLE raw_d_ref_sector (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_ref_sector PRIMARY KEY (code)
 );
 
-CREATE TABLE d_time_period (
+CREATE TABLE raw_d_time_period (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_time_period PRIMARY KEY (code)
 );
 
-CREATE TABLE d_counterpart_area (
+CREATE TABLE raw_d_counterpart_area (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_counterpart_area PRIMARY KEY (code)
 );
 
-CREATE TABLE d_unit_measure (
+CREATE TABLE raw_d_unit_measure (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_unit_measure PRIMARY KEY (code)
 );
 
-CREATE TABLE d_decimals (
+CREATE TABLE raw_d_decimals (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_decimals PRIMARY KEY (code)
 );
 
-CREATE TABLE d_unit_mult (
+CREATE TABLE raw_d_unit_mult (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_unit_mult PRIMARY KEY (code)
 );
 
-CREATE TABLE d_accounting_entry (
+CREATE TABLE raw_d_accounting_entry (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_accounting_entry PRIMARY KEY (code)
 );
 
-CREATE TABLE d_instr_asset (
+CREATE TABLE raw_d_instr_asset (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_instr_asset PRIMARY KEY (code)
 );
 
-CREATE TABLE d_activity (
+CREATE TABLE raw_d_activity (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_activity PRIMARY KEY (code)
 );
 
-CREATE TABLE d_counterpart_sector (
+CREATE TABLE raw_d_counterpart_sector (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
     CONSTRAINT pk_counterpart_sector PRIMARY KEY (code)
 );
 
-CREATE TABLE d_measure (
+CREATE TABLE raw_d_measure (
     code VARCHAR(50) NOT NULL,
     label_fr VARCHAR(255),
     label_en VARCHAR(255),
